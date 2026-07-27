@@ -1,0 +1,9 @@
+file,reason
+2016-07.pdf,"no monthly comparison table found in first two pages (pre-2021 July release, or unexpected layout)"
+2017-07.pdf,"no monthly comparison table found in first two pages (pre-2021 July release, or unexpected layout)"
+2017-08.pdf,cumulative consistency check failed -- July: cumulative_projected 75531943 != running total 275531943
+2017-09.pdf,cumulative consistency check failed -- July: cumulative_projected 75531943 != running total 275531943
+2018-07.pdf,"no monthly comparison table found in first two pages (pre-2021 July release, or unexpected layout)"
+2019-07.pdf,"no monthly comparison table found in first two pages (pre-2021 July release, or unexpected layout)"
+2020-07.pdf,"no monthly comparison table found in first two pages (pre-2021 July release, or unexpected layout)"
+2023-03.pdf,"table truncated: got 6 rows, expected 9 for a March release"

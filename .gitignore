@@ -1,0 +1,14 @@
+# NOTE: unlike a typical project, data/*.csv and pdf/*.pdf are the whole
+# point of this repo (the archive and its extracted CSV) and are tracked
+# intentionally -- do not gitignore them.
+
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
